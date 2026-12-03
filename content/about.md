@@ -48,7 +48,7 @@ mail: kyrie.eleison.net @ gmail.com
 ### Social
 
 - [Bluesky： @kyrie-eleison.net](https://bsky.app/profile/did:plc:qulc53omr7mz6tv7uegijpt6)
-- [Mastodon(fedibird.com)：@mountrev@fedibird.com](https://fedibird.com/web/accounts/111664519035738340/about#)
+- [Mastodon(fedibird.com)：@mountrev@fedibird.com](https://fedibird.com/@mountrev)
 - [photographia](https://photographia.kyrie-eleison.net/)：峰のお一人様写真SNS
 - [OFUSEで応援する](https://ofuse.me/seelsorge/letter)
 
