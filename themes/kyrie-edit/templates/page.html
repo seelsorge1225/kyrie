@@ -1,0 +1,30 @@
+<article class="page-card">
+  <input type="radio" name="font-choice" id="font-mincho" class="font-radio" checked>
+  <input type="radio" name="font-choice" id="font-gothic" class="font-radio">
+  <input type="radio" name="font-choice" id="font-ud" class="font-radio">
+  <script src="{{ theme.asset_url }}/font-switch.js?v={{ theme.asset_version }}"></script>
+
+  {{{ nav.breadcrumbs }}}
+
+  <div class="font-switch" role="radiogroup" aria-label="本文の書体">
+    <label for="font-mincho" class="font-switch-opt font-switch-opt--mincho">明朝体</label>
+    <label for="font-gothic" class="font-switch-opt font-switch-opt--gothic">ゴシック体</label>
+    <label for="font-ud" class="font-switch-opt font-switch-opt--ud">UD体</label>
+  </div>
+
+  <header class="page-header">
+    <h1 class="page-title">{{ page.title }}</h1>
+    {{{ page.meta_html }}}
+  </header>
+
+  <div class="page-content">
+    {{{ page.content }}}
+    {{{ page.folder_pages_html }}}
+  </div>
+
+  <div class="page-support">
+    <a class="support-btn" href="https://ofuse.me/seelsorge/letter" target="_blank" rel="noopener noreferrer">♡ &amp; message</a>
+  </div>
+
+  {{{ page.tags_html }}}
+</article>
