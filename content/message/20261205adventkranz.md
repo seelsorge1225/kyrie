@@ -3,7 +3,7 @@ title: 王を待ち望む冠
 folder: message
 date: 2026-12-05
 updated:
-description: 闇の中を歩む民は、大いなる光を見／死の陰の地に住む者の上に、光が輝いた。──イザヤ書9:1
+description: イザヤ書9:1からのミニメッセージ
 tags:
   - 旧約聖書
 published: 2026-12-05T01:34:01+00:00
