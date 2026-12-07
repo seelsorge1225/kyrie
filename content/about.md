@@ -38,7 +38,7 @@ mail: kyrie.eleison.net @ gmail.com
 - [Bluesky： @kyrie-eleison.net](https://bsky.app/profile/did:plc:qulc53omr7mz6tv7uegijpt6)
 - [Mastodon(fedibird.com)：@mountrev](https://fedibird.com/@mountrev)
 - [photographia](https://photographia.kyrie-eleison.net/)：峰のお一人様写真SNS
-- [WORDSWORLD]：峰の一次創作小説置き場
+- [WORDSWORLD](https://seelsorge1225.github.io/wordsworld/)：峰の一次創作小説置き場
 - [OFUSEで応援する](https://ofuse.me/seelsorge/letter)
 
 ### Traditional Christian Church – not a cult
