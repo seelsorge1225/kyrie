@@ -7,8 +7,7 @@ published: 2026-10-30T13:08:11Z
 tomos_github_document_id: 7c9eca30-04f0-4158-9f65-470ece0e691c
 ---
 
-![2a09cd1f-a8a8-47b9-8911-9c0bcb203c1c-1_all_1712](files/article-d6804a90f843/tms-b1fc6157e4a453e2.png)
-
+![profile](https://pub-aa20ad6e84bc4a38a975f3fbc60a3e30.r2.dev/tomos/2026/GzXRCIrIXOPMUeZ1757686716_1757686725.png)
 
 ### 峰（mine）
 
@@ -39,6 +38,7 @@ mail: kyrie.eleison.net @ gmail.com
 - [Bluesky： @kyrie-eleison.net](https://bsky.app/profile/did:plc:qulc53omr7mz6tv7uegijpt6)
 - [Mastodon(fedibird.com)：@mountrev](https://fedibird.com/@mountrev)
 - [photographia](https://photographia.kyrie-eleison.net/)：峰のお一人様写真SNS
+- [WORDSWORLD]：峰の一次創作小説置き場
 - [OFUSEで応援する](https://ofuse.me/seelsorge/letter)
 
 ### Traditional Christian Church – not a cult
