@@ -782,7 +782,12 @@ hr { border: 0; border-top: 1px solid var(--k-border); margin: 2rem 0; }
   .folder-pagination-pages { grid-column: 1 / -1; grid-row: 1; }
   .theme-toggle-btn { height: 48px; width: 48px; }
   /* 引用ブロック末尾の余白を消す */
-.page-content blockquote > :last-child {
-  margin-bottom: 0;
+blockquote > p:last-child {
+  margin-bottom: 0 !important;
+}
+
+/* 確認用：反映されると引用の左線が赤になる */
+blockquote {
+  border-left-color: red !important;
 }
 }
