@@ -833,5 +833,5 @@ hr { border: 0; border-top: 1px solid var(--k-border); margin: 2rem 0; }
 
 /* ダークモード時 */
 .theme-toggle-input:checked ~ .site-shell .page-content strong {
-  background: linear-gradient(transparent 60%, rgb(214 179 40 / 55%) 60%);
+  background: linear-gradient(transparent 60%, rgb(214 179 40 / 28%) 60%);
 }
