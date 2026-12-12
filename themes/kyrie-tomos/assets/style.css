@@ -822,3 +822,16 @@ hr { border: 0; border-top: 1px solid var(--k-border); margin: 2rem 0; }
 .page-content blockquote > :last-child {
   margin-bottom: 0;
 }
+
+/* 強調をマーカー風に */
+.page-content strong {
+  font-weight: inherit;
+  background: linear-gradient(transparent 60%, #fff176 60%);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+/* ダークモード時 */
+.theme-toggle-input:checked ~ .site-shell .page-content strong {
+  background: linear-gradient(transparent 60%, rgb(214 179 40 / 55%) 60%);
+}
