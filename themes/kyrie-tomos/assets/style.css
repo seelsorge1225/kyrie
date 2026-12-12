@@ -823,3 +823,16 @@ hr { border: 0; border-top: 1px solid var(--k-border); margin: 2rem 0; }
   margin-bottom: 0;
 }
 
+/* ライトモード：強調はマーカー風の下線 */
+.page-content strong {
+  font-weight: inherit;
+  background: linear-gradient(transparent 60%, #fff176 60%);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+/* ダークモード：マーカーをやめて太字にする */
+.theme-toggle-input:checked ~ .site-shell .page-content strong {
+  font-weight: 700;
+  background: none;
+}
