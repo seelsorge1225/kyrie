@@ -104,7 +104,7 @@ return [
         'language' => 'ja',
     ],
     'theme' => [
-        'name' => 'kyrie-edit',
+        'name' => 'tomos-note',
     ],
     'paths' => [
         'content_dir' => __DIR__ . '/content',
