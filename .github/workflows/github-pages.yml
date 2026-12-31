@@ -66,6 +66,39 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
+          # Tomos Publishing Core update support v1
+          pin_file=".tomos-publishing-core"
+          if [ -L "$pin_file" ]; then
+            echo "Publishing Core pin must not be a symbolic link." >&2
+            exit 1
+          fi
+          if [ -e "$pin_file" ]; then
+            test -f "$pin_file"
+            requested_core="$(
+              php -r '
+                $pin = file_get_contents($argv[1], false, null, 0, 42);
+                if (!is_string($pin) || !preg_match("/\A[a-f0-9]{40}\n\z/", $pin)) {
+                  fwrite(STDERR, "Publishing Core pin is invalid.\n");
+                  exit(1);
+                }
+                echo substr($pin, 0, 40);
+              ' "$pin_file"
+            )"
+            # The reviewed migration already approves its first release.
+            if [ "$requested_core" != "a13f516bb90b4a907c8b4c6f6b48584e03c73313" ]; then
+              curl --fail --silent --show-error --max-time 20 --max-filesize 16384 \
+                'https://tomoswords.org/github-admin/publishing-core-releases.json' |
+                php -r '
+                  $policy = json_decode(stream_get_contents(STDIN), true);
+                  $approved = $policy["approved"] ?? null;
+                  if (!is_array($approved) || !in_array($argv[1], $approved, true)) {
+                    fwrite(STDERR, "Publishing Core pin is not an approved release.\n");
+                    exit(1);
+                  }
+                ' "$requested_core"
+            fi
+            TOMOS_VERSION="$requested_core"
+          fi
           tomos_root="$RUNNER_TEMP/tomos-core"
           git clone --depth 1 "$TOMOS_REPOSITORY" "$tomos_root"
           git -C "$tomos_root" fetch --depth 1 origin "$TOMOS_VERSION"
